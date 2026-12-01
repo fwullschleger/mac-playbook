@@ -22,7 +22,6 @@ homebrew_taps:
   - { name: xykong/tap, url: 'https://github.com/xykong/homebrew-tap' } # for flux-markdown
   - { name: typewhisper/tap, url: 'https://github.com/typewhisper/homebrew-tap' }
   - { name: danerwilliams/tap, url: 'https://github.com/danerwilliams/homebrew-tap' } # for charcoal
-  - { name: theshiver/tap, url: 'https://github.com/theshiver/homebrew-tap' } # for slapss
  
 homebrew_installed_packages:
   - ansible # installed via Homebrew (bootstrap prerequisite)
@@ -106,7 +105,7 @@ homebrew_cask_apps:
   - raspberry-pi-imager
   - rider
   - shottr
-  - slapss # from theshiver/tap
+  - theshiver/tap/slapss 
   - spotify
   - synology-drive
   - t3-code
