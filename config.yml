@@ -35,6 +35,7 @@ homebrew_installed_packages:
   - docker
   - eza
   - fd
+  - ffmpeg
   - fzf
   - gh
   - git
